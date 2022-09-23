@@ -5,8 +5,9 @@
 
 ![image](https://user-images.githubusercontent.com/114121814/191879964-3df32e42-7957-4f45-88cc-3f5ce9a75cbe.png)
 
+![image](https://user-images.githubusercontent.com/114121814/191880084-535ddf40-5936-4eb8-889f-dcadc65f66ba.png)
 
 2 - crear perfil
 
-![image](https://user-images.githubusercontent.com/114121814/191880084-535ddf40-5936-4eb8-889f-dcadc65f66ba.png)
+
 ![image](https://user-images.githubusercontent.com/114121814/191880626-2902031c-749b-47a5-adfc-35730c5d6ab0.png)
