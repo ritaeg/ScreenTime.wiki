@@ -6,3 +6,5 @@ revisar que el calendario asignado al consultor esté correcto (tenga los dias l
 
 ![image](https://user-images.githubusercontent.com/114121814/191972027-84c97a9d-857a-4f66-a560-4906643b2806.png)
 
+
+![image](https://user-images.githubusercontent.com/114121814/191972348-9167ca45-f200-475f-baf6-7fe4e44ca158.png)
