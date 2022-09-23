@@ -2,5 +2,6 @@
 
 Solucion:
 
-revisar que tenga asignado proyecto y tareas (se los asigna el manager)
-revisar que el proyecto esté activo
+-revisar que tenga asignado proyecto y tareas (se los asigna el manager)
+
+-revisar que el proyecto esté activo
