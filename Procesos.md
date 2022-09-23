@@ -1,1 +1,1 @@
-alta
+-[alta de usuario](https://github.com/ritaeg/ScreenTime/wiki/Alta-de-usuario)
