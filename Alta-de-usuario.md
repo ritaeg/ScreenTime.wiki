@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/114121814/192375987-4866ee65-7c0f-444a-8535-d9c212e30511.png)
 
-[Supervisión de Recursos](https://github.com/ritaeg/ScreenTime/wiki/Supervisi%C3%B3n-de-Recursos)
 
 ![image](https://user-images.githubusercontent.com/114121814/193875583-15ea6552-db12-4291-a256-9f1a06c409ee.png)
 
+[Supervisión de Recursos](https://github.com/ritaeg/ScreenTime/wiki/Supervisi%C3%B3n-de-Recursos)
