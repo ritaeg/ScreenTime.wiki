@@ -4,3 +4,6 @@
 -[alta de usuario](https://github.com/ritaeg/ScreenTime/wiki/Alta-de-usuario)
 
 -[Blanqueo de password](https://github.com/ritaeg/ScreenTime/wiki/Blanqueo-de-password)
+
+-[Asignar calendario] (https://github.com/ritaeg/ScreenTime/wiki/Asignar-calendario)
+
