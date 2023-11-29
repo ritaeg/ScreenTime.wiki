@@ -11,4 +11,8 @@ Para configurar la fecha de cierre de un período para una UN:
 3-
 ![image](https://github.com/ritaeg/ScreenTime/assets/114121814/3cca9a27-ed78-4a03-80cd-ef4224344111)
 
+Fecha cierre Recurso= fecha a partir de la cual no podrá el recurso modificar las horas que cargó en el período
+
+Fecha cierre supervisor= fecha a partir de la cual el supervisor del recurso no podrá modificar las horas cargadas por el recurso
+
 
