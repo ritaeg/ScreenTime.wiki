@@ -9,5 +9,6 @@ Para configurar la fecha de cierre de un período para una UN:
 ![image](https://github.com/ritaeg/ScreenTime/assets/114121814/9bed1241-54ad-45dd-8bff-e6920b221a2c)
 
 3-
-![image](https://github.com/ritaeg/ScreenTime/assets/114121814/4258a836-08aa-4c84-bba9-a01151610044)
+![image](https://github.com/ritaeg/ScreenTime/assets/114121814/3cca9a27-ed78-4a03-80cd-ef4224344111)
+
 
